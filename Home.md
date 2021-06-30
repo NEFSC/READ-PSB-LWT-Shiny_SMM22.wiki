@@ -25,3 +25,4 @@ We encourage participants to attend live discussions as we think this forum for 
 
 #### Please email (leah.crowe@noaa.gov) or [log an issue](https://github.com/leahcrowe/READ-PSB-LWT-Shiny_SMM21/issues) if you have any questions!
 
+###### This page will continue to be updated as the workshop approaches
