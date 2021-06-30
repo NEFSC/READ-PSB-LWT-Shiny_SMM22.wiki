@@ -1,0 +1,26 @@
+######  Welcome to the READ-PSB-LWT-Shiny_SMM21 wiki!
+
+## This repo is for the workshop:<br/>"Shiny rules for management rules: Using R and 'shiny' to streamline marine mammal conservation"
+#### To be presented as part of [24th Biennial Conference on the Biology of Marine Mammals](https://www.smmconference.org/) 
+
+<br/>
+<br/>
+
+[This workshop](https://www.smmconference.org/workshops/#1623437746343-7125b365-e27b) will be presented over 2 days (December 11th and 12th) both <ins>virtually</ins> and <ins>in person</ins> in Palm Beach, Florida
+* The first day will be focused on introducing participants to R 'shiny' by presenting examples of tools [Hansen](https://github.com/hansenjohnson) and [Leah](https://github.com/leahcrowe) have built to aid in North Atlantic right whale conservation
+* The second day is for you to build and document your own tool to aid in your data processing, reporting, or whatever need you may have in your workflow
+
+***
+
+It is possible that we (your hosts!) will be attending virtually from Nova Scotia, Canada (Hansen) and New Zealand (Leah), and while we will be presenting on Florida time, the materials will be available via recordings and online resources so that participants from all time zones will be able to access materials during their waking hours. 
+
+We encourage participants to attend live discussions as we think this forum for sharing challenges and solutions will help foster a supportive and enduring network within the marine mammal community.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLF1SJy2msqA5YTDzxS4HM2hsSnvWwj8eJ0A&usqp=CAU)
+
+***
+
+### To sign up, please register at the [conference website](https://www.smmconference.org/registration/).
+
+
+#### Please email (leah.crowe@noaa.gov) or [log an issue](https://github.com/leahcrowe/READ-PSB-LWT-Shiny_SMM21/issues) if you have any questions!
