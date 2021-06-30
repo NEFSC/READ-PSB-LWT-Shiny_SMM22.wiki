@@ -7,8 +7,8 @@
 <br/>
 
 [This workshop](https://www.smmconference.org/workshops/#1623437746343-7125b365-e27b) will be presented over 2 days (December 11th and 12th) both <ins>virtually</ins> and <ins>in person</ins> in Palm Beach, Florida
-* The first day will be focused on introducing participants to R 'shiny' by presenting examples of tools [Hansen](https://github.com/hansenjohnson) and [Leah](https://github.com/leahcrowe) have built to aid in North Atlantic right whale conservation
-* The second day is for you to build and document your own tool to aid in your data processing, reporting, or whatever need you may have in your workflow
+* The [first day](https://github.com/leahcrowe/READ-PSB-LWT-Shiny_SMM21/wiki/Day-1:-Learn) will be focused on introducing participants to R 'shiny' by presenting examples of tools [Hansen](https://github.com/hansenjohnson) and [Leah](https://github.com/leahcrowe) have built to aid in North Atlantic right whale conservation
+* The [second day](https://github.com/leahcrowe/READ-PSB-LWT-Shiny_SMM21/wiki/Day-2:-Build) is for you to build and document your own tool to aid in your data processing, reporting, or whatever need you may have in your workflow
 
 ***
 
