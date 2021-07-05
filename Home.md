@@ -1,6 +1,6 @@
 ######  Welcome to the READ-PSB-LWT-Shiny_SMM21 wiki!
 
-## This repo is for the workshop:<br/>"Shiny rules for management rules: Using R and 'shiny' to streamline marine mammal conservation"
+## This repo is for the workshop:<br/>"Shiny tools for management rules: Using R and 'shiny' to streamline marine mammal conservation"
 #### To be presented as part of [24th Biennial Conference on the Biology of Marine Mammals](https://www.smmconference.org/) 
 
 <br/>
