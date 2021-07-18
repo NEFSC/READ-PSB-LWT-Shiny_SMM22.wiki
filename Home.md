@@ -20,9 +20,9 @@ We encourage participants to attend live discussions as we think this forum for 
 
 ***
 
-### To sign up, please register at the [conference website](https://www.smmconference.org/registration/).
+### To sign up to attend in person, please register at the [conference website](https://www.smmconference.org/registration/).
 
 
-#### Please email (leah.crowe@noaa.gov) or [log an issue](https://github.com/leahcrowe/READ-PSB-LWT-Shiny_SMM21/issues) if you have any questions!
+#### Please email (leah.crowe@noaa.gov) or [log an issue](https://github.com/leahcrowe/READ-PSB-LWT-Shiny_SMM21/issues) if you have any questions or would like to register to attend virtually!
 
 ###### *This page will continue to be updated as the workshop approaches*
