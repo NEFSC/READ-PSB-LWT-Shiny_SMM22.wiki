@@ -1,3 +1,5 @@
+## Saturday July 30th, 2022
+
 :sunrise: Morning (8:30–10:00)
 1. Overview of workshop
 * Rundown of the schedule/join the repo
