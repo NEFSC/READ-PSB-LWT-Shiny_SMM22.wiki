@@ -12,7 +12,7 @@
 
 ***
 
-It is possible that we (your hosts!) will be attending virtually from Nova Scotia, Canada (Hansen) and New Zealand (Leah), and while we will be presenting on Florida time, the materials will be available via recordings and online resources so that participants from all time zones will be able to access materials during their waking hours. 
+It is likely that at least one of us (your hosts!) will be attending virtually from outside the USA, and while we will be presenting on Florida time, the materials will be available via recordings and online resources so that participants from all time zones will be able to access materials during their waking hours. 
 
 We encourage participants to attend live discussions as we think this forum for sharing challenges and solutions will help foster a supportive and enduring network within the marine mammal community.
 
@@ -20,7 +20,7 @@ We encourage participants to attend live discussions as we think this forum for 
 
 ***
 
-### To sign up to attend in person, please register at the [conference website](https://www.smmconference.org/registration/).
+### To attend in person, please register at the [conference website](https://www.smmconference.org/registration/).
 
 
 #### Please email (leah.crowe@noaa.gov) or [log an issue](https://github.com/leahcrowe/READ-PSB-LWT-Shiny_SMM21/issues) if you have any questions or would like to register to attend virtually!
