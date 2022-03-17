@@ -1,12 +1,12 @@
 ######  Welcome to the READ-PSB-LWT-Shiny_SMM21 wiki!
 
-## This repo is for the workshop:<br/>"Shiny tools for management rules: Using R and 'shiny' to streamline marine mammal conservation"
-#### To be presented as part of [24th Biennial Conference on the Biology of Marine Mammals](https://www.smmconference.org/) 
+This repo is for the workshop:<br/>
+
+# "Shiny tools for management rules: Using R and 'shiny' to streamline marine mammal conservation"
 
 <br/>
-<br/>
 
-[This workshop](https://www.smmconference.org/workshops/#1623437746343-7125b365-e27b) will be presented over 2 days (July 30th and 31st, 2022) both <ins>virtually</ins> and <ins>in person</ins> in Palm Beach, Florida
+[This workshop](https://www.smmconference.org/workshops/#1623437746343-7125b365-e27b) will be presented as part of [24th Biennial Conference on the Biology of Marine Mammals](https://www.smmconference.org/) over 2 days (July 30th and 31st, 2022) both <ins>virtually</ins> and <ins>in person</ins> in Palm Beach, Florida
 * The [first day](https://github.com/leahcrowe/READ-PSB-LWT-Shiny_SMM21/wiki/Day-1:-Learn) will be focused on introducing participants to R 'shiny' by presenting examples of tools [Hansen](https://github.com/hansenjohnson) and [Leah](https://github.com/leahcrowe) have built to aid in North Atlantic right whale conservation
 * The [second day](https://github.com/leahcrowe/READ-PSB-LWT-Shiny_SMM21/wiki/Day-2:-Build) is for you to build and document your own tool to aid in your data processing, reporting, or whatever need you may have in your workflow
 
