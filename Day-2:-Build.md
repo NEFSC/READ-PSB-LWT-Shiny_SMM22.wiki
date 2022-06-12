@@ -2,7 +2,7 @@
 
 :sunrise: Morning (8:30–10:00)
 
-1. Users will work to modify a provided shiny app example for their specific needs
+1. Users will work to modify a provided Shiny app example for their specific needs
 2. Group discussion (last half hour): App building check-in
 
 :coffee: COFFEE BREAK (10:00–10:30)
