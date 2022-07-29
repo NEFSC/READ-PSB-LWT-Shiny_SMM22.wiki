@@ -15,14 +15,15 @@
 
 :sunny: Afternoon (13:30–15:00)
 
-1. Document in the Wiki
-2. <ins>Group discussion</ins> (last half hour): Documentation check-in
+1. Documentation
+2. Modify simplified App
 
 :coffee: COFFEE BREAK (15:00–15:30)
 
 :sunny: Afternoon continued (15:30–17:30)
 
-2. Continue documenting
-3. <ins>Group discussion</ins> (last hour): Revisit goals from Day 1
+3. <ins>Group discussion</ins> (lfirst half hour): Check-in on documentation and modification process
+4. Deployment options
+5. <ins>Group discussion</ins> (last hour): Revisit goals from Day 1
 * Do folks see Shiny and R as viable tools for the goals they set?
 * Next steps and staying connected
