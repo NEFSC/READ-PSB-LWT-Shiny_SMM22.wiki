@@ -12,7 +12,7 @@ This repo is for the workshop:<br/>
 
 ***
 
-It is likely that at least one of us (your hosts!) will be attending virtually from outside the USA, and while we will be presenting on Florida time, the materials will be available via recordings and online resources so that participants from all time zones will be able to access materials during their waking hours. 
+Leah will be in-person in Florida while Hansen will be hosting virtually from Canada. We will be presenting on Florida time, and the materials are available at [this website](https://leahcrowe.github.io/Shiny_SMM22_workshop/) via slides, recordings, and other online resources so that participants from all time zones will be able to access materials during their waking hours. 
 
 We encourage participants to attend live discussions as we think this forum for sharing challenges and solutions will help foster a supportive and enduring network within the marine mammal community.
 
