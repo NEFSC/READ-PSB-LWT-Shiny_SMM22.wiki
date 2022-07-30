@@ -15,7 +15,8 @@ This repo is for the workshop:<br/>
 Leah will be in-person in Florida while Hansen will be hosting virtually from Canada. We will be presenting on Florida time, and the materials are available at [this website](https://leahcrowe.github.io/Shiny_SMM22_workshop/) via slides, recordings, and other online resources so that participants from all time zones will be able to access materials during their waking hours. 
 
 We will use apps we have built that are relevant to North Atlantic right whale conservation as examples, including:
-[NERW apps](https://github.com/NEFSC/READ-PSB-LWT-narwss_rwsas_apps)
+[NERW apps](https://github.com/NEFSC/READ-PSB-LWT-narwss_rwsas_apps) 
+and 
 [WhaleMap](https://github.com/hansenjohnson/WhaleMap)
 
 We encourage participants to attend live discussions as we think this forum for sharing challenges and solutions will help foster a supportive and enduring network within the marine mammal community.
